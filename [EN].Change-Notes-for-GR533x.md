@@ -34,7 +34,7 @@ with high probability.
 5. Optimized the execution time of the AON_WDT feeding function. 
 6. Optimized interrupt protection during ADC sampling. 
 
-### 2. Bluetooth 
+### 3. Bluetooth 
  
 1. Added support for Secure Connections (SC) and arbitrary combinations of public and static addresses in Find 
 My. 
